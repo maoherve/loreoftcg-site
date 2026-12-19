@@ -1,0 +1,21 @@
+{
+ "games": {
+  "lorcana": {
+   "n": 3515,
+   "v": "8b63dd188dde"
+  },
+  "onepiece": {
+   "n": 5706,
+   "v": "535f93402f64"
+  },
+  "pokemon": {
+   "n": 20760,
+   "v": "4ba0421ffb23"
+  },
+  "riftbound": {
+   "n": 1320,
+   "v": "81600562a05e"
+  }
+ },
+ "model": "model-v1.tflite"
+}
