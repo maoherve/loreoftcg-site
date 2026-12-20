@@ -14,7 +14,11 @@
   },
   "riftbound": {
    "n": 1557,
-   "v": "a55f86918f50"
+   "v": "a0f0fe870db8"
+  },
+  "yugioh": {
+   "n": 14175,
+   "v": "04390197a3c9"
   }
  },
  "model": "model-v1.tflite"
