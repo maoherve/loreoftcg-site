@@ -21,12 +21,12 @@ INDEX = f'''
 <div class="card"><h3>Scan</h3><p>Prends ta carte en photo : l’app la reconnaît et l’ajoute à ta collection.</p></div>
 <div class="card"><h3>Pré-grading</h3><p>Centrage, coins, bords, surface : une estimation de la note PSA avant d’envoyer ta carte.</p></div>
 <div class="card"><h3>Valeur de la collection</h3><p>Les prix du marché (Cardmarket, TCGplayer) mis à jour chaque jour, toutes versions comprises.</p></div>
-<div class="card"><h3>4 jeux</h3><p>One Piece, Pokémon, Disney Lorcana et Riftbound, avec les promos et les versions alternatives.</p></div>
+<div class="card"><h3>5 jeux</h3><p>One Piece, Pokémon, Disney Lorcana, Riftbound et Yu-Gi-Oh!, avec les promos et les versions alternatives.</p></div>
 </div>
 <span class="soon">Bientôt sur Google Play et l’App Store</span>
 <h2 class="lang">In English</h2>
-<p>Lore of TCG scans your trading cards, tracks your collection’s value with daily market prices and tells you whether a card is worth grading. One Piece, Pokémon, Disney Lorcana and Riftbound. Coming soon to Google Play and the App Store.</p>
-<p class="note">Lore of TCG est une application indépendante, non affiliée à Bandai, The Pokémon Company, Nintendo, Disney, Ravensburger, Riot Games, PSA, Cardmarket ni TCGplayer. Les noms et images des cartes appartiennent à leurs propriétaires respectifs.<br>
+<p>Lore of TCG scans your trading cards, tracks your collection’s value with daily market prices and tells you whether a card is worth grading. One Piece, Pokémon, Disney Lorcana, Riftbound and Yu-Gi-Oh!. Coming soon to Google Play and the App Store.</p>
+<p class="note">Lore of TCG est une application indépendante, non affiliée à Bandai, The Pokémon Company, Nintendo, Disney, Ravensburger, Riot Games, Konami, PSA, Cardmarket ni TCGplayer. Les noms et images des cartes appartiennent à leurs propriétaires respectifs.<br>
 Lore of TCG is an independent app, not affiliated with or endorsed by any of these companies.</p>
 <p>Contact : {M}</p>'''
 
@@ -51,7 +51,7 @@ PRIVACY = f'''
 <h2>4. Abonnement Premium</h2>
 <p>Les paiements sont gérés par <strong>Google Play</strong> ou l’<strong>App Store</strong> : nous ne voyons jamais tes coordonnées bancaires. Le service <strong>RevenueCat</strong> reçoit un identifiant anonyme (ou l’identifiant de ton compte si tu es connecté) et l’historique de tes achats, pour savoir si ton abonnement est actif.</p>
 <h2>5. Prix et images des cartes</h2>
-<p>Pour afficher les cartes, leurs images et leurs prix, l’app contacte des services publics de données sur les cartes (optcgapi.com, TCGdex, Lorcast, la galerie de cartes de Riot Games, Limitless TCG, Cardmarket, pokemontcg.io). Comme pour tout site web, ces services voient l’adresse IP de ton téléphone. Aucune donnée personnelle ne leur est envoyée.</p>
+<p>Pour afficher les cartes, leurs images et leurs prix, l’app contacte des services publics de données sur les cartes (optcgapi.com, TCGdex, Lorcast, la galerie de cartes de Riot Games, Limitless TCG, Cardmarket, pokemontcg.io) et notre copie des cartes Yu-Gi-Oh! (cdn.loreoftcg.com, hébergée par Cloudflare). Comme pour tout site web, ces services voient l’adresse IP de ton téléphone. Aucune donnée personnelle ne leur est envoyée.</p>
 <h2>6. Publicité (seulement si tu la demandes)</h2>
 <p>Quand tes scans ou pré-gradings gratuits sont épuisés, l’app te propose de regarder une publicité pour en récupérer. Il n’y a aucune autre publicité dans l’app. Si tu acceptes, la publicité est fournie par <strong>Google AdMob</strong>, qui reçoit des données de ton téléphone (adresse IP, modèle, identifiant publicitaire) pour l’afficher, la mesurer et lutter contre la fraude. En Europe, l’app te demande d’abord ton consentement (formulaire de Google) ; si tu refuses, les publicités ne sont pas personnalisées. Tu peux changer ce choix dans <strong>Réglages → Publicité : mes choix de confidentialité</strong>. Voir <a href="https://policies.google.com/technologies/partner-sites">comment Google utilise ces données</a>. Les abonnés Premium ne voient jamais de publicité.</p>
 <h2>7. Ce que nous ne faisons pas</h2>
@@ -72,7 +72,7 @@ PRIVACY = f'''
 <h2>Camera and photos</h2><p>Photos used to scan or pre-grade a card are analyzed on your phone and are never uploaded.</p>
 <h2>Optional account (Sign in with Google)</h2><p>We store on our server (hosted by Supabase): your email address and Google user id, your trial end date and free-tier usage counters, your price alerts, and your phone’s notification token and language (alerts are sent through Expo’s push service). We do not store your collection.</p>
 <h2>Premium subscription</h2><p>Payments are handled by Google Play or the App Store; we never see your payment details. RevenueCat receives an anonymous id (or your account id when signed in) and your purchase history to check your subscription.</p>
-<h2>Card data</h2><p>Card images and prices come from public card data services (optcgapi.com, TCGdex, Lorcast, Riot Games' card gallery, Limitless TCG, Cardmarket, pokemontcg.io), which see your IP address like any website. No personal data is sent to them.</p>
+<h2>Card data</h2><p>Card images and prices come from public card data services (optcgapi.com, TCGdex, Lorcast, Riot Games' card gallery, Limitless TCG, Cardmarket, pokemontcg.io, and our copy of the Yu-Gi-Oh! cards on cdn.loreoftcg.com, hosted by Cloudflare), which see your IP address like any website. No personal data is sent to them.</p>
 <h2>Ads (only if you ask)</h2><p>When your free scans or pre-grades run out, the app offers an ad to watch to get some back; there are no other ads. If you accept, the ad comes from <strong>Google AdMob</strong>, which receives data from your phone (IP address, model, advertising ID) to show and measure it and to prevent fraud. In Europe the app first asks for your consent (Google’s form); if you decline, ads are not personalized. You can change your choice in <strong>Settings → Ads: my privacy choices</strong>. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses this data</a>. Premium subscribers never see ads.</p>
 <h2>What we don’t do</h2><p>No other ads, no analytics, no tracking, no data sales.</p>
 <h2>Retention and deletion</h2><p>Account data is kept while the account exists. Delete it anytime in the app (<strong>Settings → Delete my account</strong>) or by email; all account data is then erased.</p>
@@ -95,7 +95,7 @@ DELETE = '''
 
 for name, title, desc, body in [
     ('index.html', 'Lore of TCG : scan, cote et pré-grading de tes cartes',
-     'Scanne tes cartes One Piece, Pokémon, Lorcana et Riftbound, suis leur valeur et sache si elles valent le coup d’être gradées.', INDEX),
+     'Scanne tes cartes One Piece, Pokémon, Lorcana, Riftbound et Yu-Gi-Oh!, suis leur valeur et sache si elles valent le coup d’être gradées.', INDEX),
     ('confidentialite.html', 'Politique de confidentialité · Lore of TCG', 'Quelles données Lore of TCG utilise et comment les supprimer.', PRIVACY),
     ('suppression-compte.html', 'Supprimer son compte · Lore of TCG', 'Comment supprimer ton compte Lore of TCG et quelles données sont effacées.', DELETE),
 ]:
