@@ -88,12 +88,12 @@ DELETE = '''
 <h2>Sans l’application</h2>
 <p>Écris à <a href="mailto:loreoftcg@gmail.com?subject=Suppression%20de%20compte">loreoftcg@gmail.com</a> depuis l’adresse e-mail de ton compte, avec pour objet « Suppression de compte ». Nous supprimons le compte sous 7 jours et te le confirmons.</p>
 <h2>Ce qui est supprimé</h2>
-<p>Définitivement : ton compte (adresse e-mail, identifiant Google), ta période d’essai et tes compteurs de scans, tes alertes de prix et les jetons de notification de tes téléphones. Rien n’est conservé.</p>
+<p>Définitivement : ton compte (adresse e-mail, identifiant Google), ta période d’essai et tes compteurs de scans, tes alertes de prix et les jetons de notification de tes téléphones. Seule reste l’empreinte chiffrée de l’identifiant du téléphone, sans lien avec toi ni ton compte, pour qu’une suppression ne redonne pas une période d’essai.</p>
 <p>Ta collection n’est pas concernée : elle est enregistrée sur ton téléphone uniquement et disparaît quand tu désinstalles l’app.</p>
 <p>Un abonnement Premium en cours n’est pas annulé par la suppression du compte : annule-le dans Google Play (Paiements et abonnements) ou dans les réglages de ton iPhone.</p>
 <hr>
 <h2>Delete your account (English)</h2>
-<p>In the app: <strong>Settings</strong> (gear icon, top right) → <strong>Delete my account</strong>. Or email <a href="mailto:loreoftcg@gmail.com?subject=Account%20deletion">loreoftcg@gmail.com</a> from your account’s address; we delete it within 7 days. Your email, Google id, trial and usage counters, price alerts and notification tokens are deleted permanently. Cancel any Premium subscription separately in Google Play or your iPhone settings.</p>'''
+<p>In the app: <strong>Settings</strong> (gear icon, top right) → <strong>Delete my account</strong>. Or email <a href="mailto:loreoftcg@gmail.com?subject=Account%20deletion">loreoftcg@gmail.com</a> from your account’s address; we delete it within 7 days. Your email, Google id, trial and usage counters, price alerts and notification tokens are deleted permanently. Only the hash of the phone’s id stays, unlinked from you and your account, so that deleting an account does not give a new free trial. Cancel any Premium subscription separately in Google Play or your iPhone settings.</p>'''
 
 for name, title, desc, body in [
     ('index.html', 'Lore of TCG : scan, cote et pré-grading de tes cartes',
