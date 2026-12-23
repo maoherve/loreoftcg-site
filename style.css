@@ -1,27 +1,47 @@
-:root{--navy:#0F2038;--red:#d62828;--ink:#1d1d1f;--grey:#6e6e73;--bg:#f6f6f8}
+/* Charte « Étui », palette Dragée : mêmes couleurs et polices que l'app (src/components/ui.tsx). */
+@font-face{font-family:"Sofia Sans";font-weight:400;font-display:swap;src:url(fonts/SofiaSans_400Regular.ttf)}
+@font-face{font-family:"Sofia Sans";font-weight:700;font-display:swap;src:url(fonts/SofiaSans_700Bold.ttf)}
+@font-face{font-family:"Sofia Sans Extra Condensed";font-weight:800;font-display:swap;src:url(fonts/SofiaSansExtraCondensed_800ExtraBold.ttf)}
+:root{--ink:#3A1B4E;--accent:#9A2F68;--grey:#71558A;--line:#CDB4DE;--outline:#9A78B3;--tile:#EBDDF4;--bg:#F8F2FC;
+--holo:linear-gradient(110deg,#FBD9E3,#FCEFCF 28%,#D9F3E0 52%,#D6E6FC 76%,#E4D8FA)}
 *{box-sizing:border-box}
-body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-header{background:var(--navy);color:#fff;padding:20px}
-header .in{max-width:860px;margin:auto;display:flex;align-items:center;gap:14px}
+body{margin:0;font:18px/1.6 "Sofia Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:"Sofia Sans Extra Condensed","Sofia Sans",sans-serif;font-weight:800;line-height:1.08;text-wrap:balance}
+header{background:var(--tile);padding:14px 20px}
+header .in{max-width:920px;margin:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 header img{width:44px;height:44px;border-radius:10px}
-header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
-header nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
-header nav a{font-weight:500;font-size:15px;opacity:.9}
-main{max-width:860px;margin:auto;padding:32px 20px 60px}
-h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:.2em 0}
-h2{margin-top:2em}
-a{color:var(--red)}
-.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.hero img{width:128px;height:128px;border-radius:28px;box-shadow:0 8px 24px #0002}
-.lead{font-size:20px;color:var(--grey);margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:32px}
-.card{background:#fff;border-radius:16px;padding:18px 20px}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:var(--grey);font-size:15px}
-.soon{display:inline-block;margin-top:28px;background:var(--red);color:#fff;border-radius:999px;padding:10px 20px;font-weight:600}
-.note{font-size:14px;color:var(--grey);margin-top:40px}
-footer{border-top:1px solid #dde1e7;padding:20px;text-align:center;font-size:14px;color:var(--grey)}
+header a{color:var(--ink);text-decoration:none;font:800 28px/1 "Sofia Sans Extra Condensed",sans-serif}
+header nav{margin-left:auto;display:flex;gap:18px}
+header nav a{font:700 16px/1.4 "Sofia Sans",sans-serif;padding:8px 0}
+header a:hover{text-decoration:underline}
+main{max-width:960px;margin:auto;padding:32px 20px 60px}
+h1{font-size:clamp(40px,7vw,60px);margin:.2em 0}
+h2{font-size:34px;margin:1.6em 0 .4em}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:center;background:var(--holo);border-radius:28px;padding:44px}
+.hero h1{font-size:clamp(56px,9vw,96px);margin:0 0 .15em}
+.lead{font-size:22px;line-height:1.45;margin:0;max-width:30ch}
+.shot{display:block;width:100%;height:auto;border:2px solid var(--outline);border-radius:22px;background:var(--bg)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.shots figure{margin:0}
+.shots figcaption{font-weight:700;text-align:center;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.card h3{margin:0 0 6px;font-size:28px}
+.card p{margin:0;color:var(--grey)}
+.soon{display:inline-block;margin-top:24px;background:var(--ink);color:#fff;border-radius:10px;padding:10px 18px;font-weight:700}
+.note{font-size:15px;color:var(--grey);margin-top:40px}
+hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+footer{border-top:1px solid var(--line);padding:20px;text-align:center;font-size:15px;color:var(--grey)}
 footer a{color:var(--grey)}
-table{border-collapse:collapse;width:100%;background:#fff;border-radius:12px;overflow:hidden;font-size:15px}
-td,th{padding:10px 12px;border-bottom:1px solid #eef0f3;text-align:left;vertical-align:top}
-.lang{font-size:15px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:16px}
+td,th{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+@media(max-width:720px){
+header nav{margin-left:0;width:100%}
+.hero{grid-template-columns:1fr;padding:28px 24px;gap:28px}
+.hero .shot{max-width:260px;margin:auto}
+.grid{grid-template-columns:1fr}
+.shots{grid-template-columns:repeat(3,70%);overflow-x:auto;margin-inline:-20px;padding:0 20px 8px;scroll-snap-type:x proximity}
+.shots figure{scroll-snap-align:center}
+}

@@ -1,4 +1,4 @@
-# Builds the three static pages of loreoftcg.trafalgarmao.com. Run: python3 build.py
+# Builds the three static pages of loreoftcg.com. Run: python3 build.py
 M = '<a href="mailto:loreoftcg@gmail.com">loreoftcg@gmail.com</a>'
 
 
@@ -15,16 +15,22 @@ def page(title, desc, body):
 
 
 INDEX = f'''
-<section class="hero"><img src="icon.png" alt="Icône de Lore of TCG"><div>
-<h1>Lore of TCG</h1><p class="lead">Scanne tes cartes, suis la valeur de ta collection et sache si une carte vaut le coup d’être gradée.</p></div></section>
+<section class="hero"><div>
+<h1>Lore of TCG</h1><p class="lead">Scanne tes cartes, suis la valeur de ta collection et sache si une carte vaut le coup d’être gradée.</p>
+<span class="soon">Bientôt sur Google Play et l’App Store</span></div>
+<img class="shot" src="img/accueil.webp" width="600" height="1228" alt="Accueil de l’app : valeur de la collection et cartes les plus chères"></section>
 <div class="grid">
 <div class="card"><h3>Scan</h3><p>Prends ta carte en photo : l’app la reconnaît et l’ajoute à ta collection.</p></div>
 <div class="card"><h3>Pré-grading</h3><p>Centrage, coins, bords, surface : une estimation de la note PSA avant d’envoyer ta carte.</p></div>
 <div class="card"><h3>Valeur de la collection</h3><p>Les prix du marché (Cardmarket, TCGplayer) mis à jour chaque jour, toutes versions comprises.</p></div>
 <div class="card"><h3>5 jeux</h3><p>One Piece, Pokémon, Disney Lorcana, Riftbound et Yu-Gi-Oh!, avec les promos et les versions alternatives.</p></div>
 </div>
-<span class="soon">Bientôt sur Google Play et l’App Store</span>
-<h2 class="lang">In English</h2>
+<div class="shots">
+<figure><img class="shot" src="img/extension.webp" width="600" height="1228" loading="lazy" alt="Liste des cartes d’une extension, de la plus chère à la moins chère"><figcaption>Chaque extension, par prix</figcaption></figure>
+<figure><img class="shot" src="img/carte.webp" width="600" height="1228" loading="lazy" alt="Fiche d’une carte avec son prix Cardmarket"><figcaption>Le prix de chaque carte</figcaption></figure>
+<figure><img class="shot" src="img/collection.webp" width="600" height="1228" loading="lazy" alt="Collection avec les mouvements du marché sur 30 jours"><figcaption>Ta collection et le marché</figcaption></figure>
+</div>
+<h2>In English</h2>
 <p>Lore of TCG scans your trading cards, tracks your collection’s value with daily market prices and tells you whether a card is worth grading. One Piece, Pokémon, Disney Lorcana, Riftbound and Yu-Gi-Oh!. Coming soon to Google Play and the App Store.</p>
 <p class="note">Lore of TCG est une application indépendante, non affiliée à Bandai, The Pokémon Company, Nintendo, Disney, Ravensburger, Riot Games, Konami, PSA, Cardmarket ni TCGplayer. Les noms et images des cartes appartiennent à leurs propriétaires respectifs.<br>
 Lore of TCG is an independent app, not affiliated with or endorsed by any of these companies.</p>
