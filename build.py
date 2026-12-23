@@ -1,9 +1,18 @@
 # Builds the three static pages of loreoftcg.com. Run: python3 build.py
+import hashlib
+import re
+
 M = '<a href="mailto:loreoftcg@gmail.com">loreoftcg@gmail.com</a>'
 
 
+def fresh(html):
+    # ?v=<empreinte> : un fichier modifié change d'adresse, sinon le navigateur garde l'ancien (vu le 23/12 : page neuve, vieux style)
+    v = lambda m: f'{m[1]}?v={hashlib.sha256(open(m[1], "rb").read()).hexdigest()[:8]}"'
+    return re.sub(r'(?<=")((?:img/)?[\w-]+\.(?:css|png|webp))"', v, html)
+
+
 def page(title, desc, body):
-    return f'''<!doctype html>
+    return fresh(f'''<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="icon" href="favicon.png"><link rel="stylesheet" href="style.css"></head>
 <body><header><div class="in"><img src="icon.png" alt=""><a href="./">Lore of TCG</a>
@@ -11,7 +20,7 @@ def page(title, desc, body):
 <main>{body}</main>
 <footer>© 2026 Lore of TCG · {M} · <a href="confidentialite.html">Confidentialité / Privacy</a></footer>
 </body></html>
-'''
+''')
 
 
 INDEX = f'''
