@@ -1,4 +1,5 @@
 {
+ "fast": "model-v3.tflite",
  "games": {
   "lorcana": {
    "n": 3519,
