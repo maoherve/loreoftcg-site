@@ -14,6 +14,10 @@ header a{color:var(--ink);text-decoration:none;font:800 28px/1 "Sofia Sans Extra
 header nav{margin-left:auto;display:flex;gap:18px}
 header nav a{font:700 16px/1.4 "Sofia Sans",sans-serif;padding:8px 0}
 header a:hover{text-decoration:underline}
+header .lang{display:flex;gap:4px;margin-left:10px}
+header .lang a{display:flex;align-items:center;gap:7px;font:700 16px/1 "Sofia Sans",sans-serif;padding:0 10px;height:44px;border:2px solid transparent;border-radius:10px}
+header .lang a[aria-current]{border-color:var(--outline);background:var(--bg)}
+.lang svg{width:27px;height:18px;border-radius:3px;flex:none}
 main{max-width:960px;margin:auto;padding:32px 20px 60px}
 h1{font-size:clamp(40px,7vw,60px);margin:.2em 0}
 h2{font-size:34px;margin:1.6em 0 .4em}
@@ -38,7 +42,10 @@ footer a{color:var(--grey)}
 table{border-collapse:collapse;width:100%;background:#fff;font-size:16px}
 td,th{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
 @media(max-width:720px){
-header nav{margin-left:0;width:100%}
+header .in{gap:8px 10px}
+header nav{margin-left:0;width:100%;order:1}
+header .lang{margin-left:auto;gap:0}
+header .lang a{padding:0 7px}
 .hero{grid-template-columns:1fr;padding:28px 24px;gap:28px}
 .hero .shot{max-width:260px;margin:auto}
 .grid{grid-template-columns:1fr}
