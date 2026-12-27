@@ -2,24 +2,24 @@
  "fast": "model-v3.tflite",
  "games": {
   "lorcana": {
-   "n": 3519,
-   "v": "7c7bd9044f24"
+   "n": 3632,
+   "v": "64f6a5d04c7e"
   },
   "onepiece": {
-   "n": 5887,
-   "v": "191b201f9d24"
+   "n": 6188,
+   "v": "3ba41892999a"
   },
   "pokemon": {
-   "n": 21225,
-   "v": "cea31f060d31"
+   "n": 21376,
+   "v": "840bd4f20cf4"
   },
   "riftbound": {
-   "n": 1557,
-   "v": "200dbb88bf61"
+   "n": 1702,
+   "v": "b99991cdfcd5"
   },
   "yugioh": {
-   "n": 14175,
-   "v": "04390197a3c9"
+   "n": 14278,
+   "v": "d7da0547067b"
   }
  },
  "model": "model-v2.tflite"
