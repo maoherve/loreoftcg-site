@@ -68,7 +68,7 @@ INDEX = f'''
 
 PRIVACY = f'''
 <h1>Politique de confidentialité</h1>
-<p><em>Dernière mise à jour : 24 décembre 2026</em> · <a href="privacy.html" lang="en">English version</a></p>
+<p><em>Dernière mise à jour : 29 décembre 2026</em> · <a href="privacy.html" lang="en">English version</a></p>
 <p>Cette politique explique quelles données l’application <strong>Lore of TCG</strong> (Android et iOS) utilise, pourquoi, et comment les supprimer. En résumé : <strong>ta collection et tes photos restent sur ton téléphone</strong>, le compte est facultatif, aucune donnée n’est vendue, et la seule publicité est celle que tu choisis de regarder pour récupérer des scans.</p>
 <h2>1. Sans compte</h2>
 <p>L’application fonctionne sans compte. Ta collection, ta liste d’envies, tes réglages et le cache des cartes sont enregistrés <strong>uniquement sur ton téléphone</strong>. Si tu désinstalles l’app, ils sont effacés.</p>
@@ -82,10 +82,8 @@ PRIVACY = f'''
 <tr><td>La date de fin de ta période d’essai et le nombre de scans / pré-gradings utilisés</td><td>Appliquer les limites de la version gratuite</td></tr>
 <tr><td>Une empreinte chiffrée (SHA-256) de l’identifiant de ton téléphone, impossible à retrouver</td><td>Une seule période d’essai par téléphone, contre la fraude</td></tr>
 <tr><td>Les pubs récompensées que tu as regardées (nombre par jour, identifiant de transaction de Google)</td><td>Te rendre tes scans, une fois par pub</td></tr>
-<tr><td>Tes alertes de prix (carte suivie, prix visé)</td><td>Te prévenir quand une carte atteint ton prix</td></tr>
-<tr><td>Le jeton de notification de ton téléphone et ta langue</td><td>T’envoyer ces alertes (via le service de notifications d’Expo)</td></tr>
 </table>
-<p>Nous n’enregistrons pas ta collection.</p>
+<p>Nous n’enregistrons ni ta collection, ni tes alertes de prix : ton téléphone vérifie lui-même les prix, environ une fois par jour, et affiche la notification.</p>
 <h2>4. Abonnement Premium</h2>
 <p>Les paiements sont gérés par <strong>Google Play</strong> ou l’<strong>App Store</strong> : nous ne voyons jamais tes coordonnées bancaires. Le service <strong>RevenueCat</strong> reçoit un identifiant anonyme (ou l’identifiant de ton compte si tu es connecté) et l’historique de tes achats, pour savoir si ton abonnement est actif.</p>
 <h2>5. Prix et images des cartes</h2>
@@ -111,7 +109,7 @@ DELETE = '''
 <h2>Sans l’application</h2>
 <p>Écris à <a href="mailto:loreoftcg@gmail.com?subject=Suppression%20de%20compte">loreoftcg@gmail.com</a> depuis l’adresse e-mail de ton compte, avec pour objet « Suppression de compte ». Nous supprimons le compte sous 7 jours et te le confirmons.</p>
 <h2>Ce qui est supprimé</h2>
-<p>Définitivement : ton compte (adresse e-mail, identifiant Google), ta période d’essai et tes compteurs de scans, tes alertes de prix et les jetons de notification de tes téléphones. Seule reste l’empreinte chiffrée de l’identifiant du téléphone, sans lien avec toi ni ton compte, pour qu’une suppression ne redonne pas une période d’essai.</p>
+<p>Définitivement : ton compte (adresse e-mail, identifiant Google), ta période d’essai et tes compteurs de scans. Seule reste l’empreinte chiffrée de l’identifiant du téléphone, sans lien avec toi ni ton compte, pour qu’une suppression ne redonne pas une période d’essai.</p>
 <p>Ta collection n’est pas concernée : elle est enregistrée sur ton téléphone uniquement et disparaît quand tu désinstalles l’app.</p>
 <p>Un abonnement Premium en cours n’est pas annulé par la suppression du compte : annule-le dans Google Play (Paiements et abonnements) ou dans les réglages de ton iPhone.</p>'''
 
@@ -136,7 +134,7 @@ INDEX_EN = f'''
 
 PRIVACY_EN = f'''
 <h1>Privacy policy</h1>
-<p><em>Last updated: December 24, 2026</em> · <a href="confidentialite.html" lang="fr">Version française</a></p>
+<p><em>Last updated: December 29, 2026</em> · <a href="confidentialite.html" lang="fr">Version française</a></p>
 <p>This policy explains what data the <strong>Lore of TCG</strong> app (Android and iOS) uses, why, and how to delete it. In short: <strong>your collection and your photos stay on your phone</strong>, an account is optional, no data is sold, and the only ads are the ones you choose to watch to get scans back.</p>
 <h2>1. Without an account</h2>
 <p>The app works without an account. Your collection, wishlist, settings and the card cache are stored <strong>only on your phone</strong>. They are erased when you uninstall the app.</p>
@@ -150,10 +148,8 @@ PRIVACY_EN = f'''
 <tr><td>Your trial end date and the number of scans / pre-grades used</td><td>To apply the limits of the free version</td></tr>
 <tr><td>A SHA-256 hash of your phone’s id, which cannot be reversed</td><td>One free trial per phone, against fraud</td></tr>
 <tr><td>The rewarded ads you watched (count per day, Google’s transaction id)</td><td>To give your scans back, once per ad</td></tr>
-<tr><td>Your price alerts (card followed, target price)</td><td>To tell you when a card reaches your price</td></tr>
-<tr><td>Your phone’s notification token and your language</td><td>To send you these alerts (through Expo’s push service)</td></tr>
 </table>
-<p>We do not store your collection.</p>
+<p>We store neither your collection nor your price alerts: your phone checks the prices itself, about once a day, and shows the notification.</p>
 <h2>4. Premium subscription</h2>
 <p>Payments are handled by <strong>Google Play</strong> or the <strong>App Store</strong>: we never see your payment details. The <strong>RevenueCat</strong> service receives an anonymous id (or your account id when you are signed in) and your purchase history, to know whether your subscription is active.</p>
 <h2>5. Card prices and images</h2>
@@ -179,7 +175,7 @@ DELETE_EN = '''
 <h2>Without the app</h2>
 <p>Email <a href="mailto:loreoftcg@gmail.com?subject=Account%20deletion">loreoftcg@gmail.com</a> from your account’s email address, with the subject “Account deletion”. We delete the account within 7 days and confirm it to you.</p>
 <h2>What is deleted</h2>
-<p>Permanently: your account (email address, Google id), your trial and scan counters, your price alerts and your phones’ notification tokens. Only the hash of the phone’s id stays, unlinked from you and your account, so that deleting an account does not give a new free trial.</p>
+<p>Permanently: your account (email address, Google id), your trial and scan counters. Only the hash of the phone’s id stays, unlinked from you and your account, so that deleting an account does not give a new free trial.</p>
 <p>Your collection is not affected: it is stored only on your phone and disappears when you uninstall the app.</p>
 <p>Deleting your account does not cancel an active Premium subscription: cancel it in Google Play (Payments &amp; subscriptions) or in your iPhone’s settings.</p>'''
 
