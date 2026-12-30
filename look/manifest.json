@@ -10,8 +10,8 @@
    "v": "2d3b6145a67a"
   },
   "pokeasia": {
-   "n": 26816,
-   "v": "7f7d0b132e21"
+   "n": 26819,
+   "v": "f31945cf9828"
   },
   "pokemon": {
    "n": 21523,
@@ -19,11 +19,11 @@
   },
   "riftbound": {
    "n": 1712,
-   "v": "5c45c74bea0d"
+   "v": "ed9966b2dbe9"
   },
   "yugioh": {
-   "n": 14577,
-   "v": "3a7655dc88c1"
+   "n": 14791,
+   "v": "8fd3afddf373"
   }
  },
  "model": "model-v2.tflite"
