@@ -68,10 +68,10 @@ INDEX = f'''
 
 PRIVACY = f'''
 <h1>Politique de confidentialité</h1>
-<p><em>Dernière mise à jour : 29 décembre 2026</em> · <a href="privacy.html" lang="en">English version</a></p>
+<p><em>Dernière mise à jour : 1er janvier 2027</em> · <a href="privacy.html" lang="en">English version</a></p>
 <p>Cette politique explique quelles données l’application <strong>Lore of TCG</strong> (Android et iOS) utilise, pourquoi, et comment les supprimer. En résumé : <strong>ta collection et tes photos restent sur ton téléphone</strong>, le compte est facultatif, aucune donnée n’est vendue, et la seule publicité est celle que tu choisis de regarder pour récupérer des scans.</p>
 <h2>1. Sans compte</h2>
-<p>L’application fonctionne sans compte. Ta collection, ta liste d’envies, tes réglages et le cache des cartes sont enregistrés <strong>uniquement sur ton téléphone</strong>. Si tu désinstalles l’app, ils sont effacés.</p>
+<p>L’application fonctionne sans compte. Ta collection, ta liste d’envies, tes réglages et le cache des cartes sont enregistrés <strong>uniquement sur ton téléphone</strong>. Si tu désinstalles l’app, ils sont effacés. Seule exception : si la sauvegarde automatique de ton téléphone est activée (Google ou iCloud), elle peut en garder une copie dans ton propre compte Google ou Apple. Nous n’y avons pas accès, et tu peux la couper ou l’effacer dans les réglages du téléphone.</p>
 <h2>2. Appareil photo et photos</h2>
 <p>Les photos que tu prends ou choisis pour scanner une carte ou estimer sa note sont analysées <strong>directement sur ton téléphone</strong> (lecture du texte, mesure du centrage, des coins et des bords). Elles ne sont jamais envoyées sur nos serveurs ni à un tiers.</p>
 <h2>3. Compte (facultatif, connexion avec Google)</h2>
@@ -110,7 +110,7 @@ DELETE = '''
 <p>Écris à <a href="mailto:loreoftcg@gmail.com?subject=Suppression%20de%20compte">loreoftcg@gmail.com</a> depuis l’adresse e-mail de ton compte, avec pour objet « Suppression de compte ». Nous supprimons le compte sous 7 jours et te le confirmons.</p>
 <h2>Ce qui est supprimé</h2>
 <p>Définitivement : ton compte (adresse e-mail, identifiant Google), ta période d’essai et tes compteurs de scans. Seule reste l’empreinte chiffrée de l’identifiant du téléphone, sans lien avec toi ni ton compte, pour qu’une suppression ne redonne pas une période d’essai.</p>
-<p>Ta collection n’est pas concernée : elle est enregistrée sur ton téléphone uniquement et disparaît quand tu désinstalles l’app.</p>
+<p>Ta collection n’est pas concernée : elle est enregistrée sur ton téléphone et disparaît quand tu désinstalles l’app (sauf dans la sauvegarde Google ou iCloud de ton téléphone, si elle est activée).</p>
 <p>Un abonnement Premium en cours n’est pas annulé par la suppression du compte : annule-le dans Google Play (Paiements et abonnements) ou dans les réglages de ton iPhone.</p>'''
 
 INDEX_EN = f'''
@@ -134,10 +134,10 @@ INDEX_EN = f'''
 
 PRIVACY_EN = f'''
 <h1>Privacy policy</h1>
-<p><em>Last updated: December 29, 2026</em> · <a href="confidentialite.html" lang="fr">Version française</a></p>
+<p><em>Last updated: January 1, 2027</em> · <a href="confidentialite.html" lang="fr">Version française</a></p>
 <p>This policy explains what data the <strong>Lore of TCG</strong> app (Android and iOS) uses, why, and how to delete it. In short: <strong>your collection and your photos stay on your phone</strong>, an account is optional, no data is sold, and the only ads are the ones you choose to watch to get scans back.</p>
 <h2>1. Without an account</h2>
-<p>The app works without an account. Your collection, wishlist, settings and the card cache are stored <strong>only on your phone</strong>. They are erased when you uninstall the app.</p>
+<p>The app works without an account. Your collection, wishlist, settings and the card cache are stored <strong>only on your phone</strong>. They are erased when you uninstall the app. One exception: if your phone’s automatic backup is on (Google or iCloud), it may keep a copy in your own Google or Apple account. We have no access to it, and you can turn it off or erase it in the phone’s settings.</p>
 <h2>2. Camera and photos</h2>
 <p>The photos you take or choose to scan a card or estimate its grade are analysed <strong>directly on your phone</strong> (reading the text, measuring centering, corners and edges). They are never sent to our servers or to anyone else.</p>
 <h2>3. Account (optional, Sign in with Google)</h2>
@@ -176,7 +176,7 @@ DELETE_EN = '''
 <p>Email <a href="mailto:loreoftcg@gmail.com?subject=Account%20deletion">loreoftcg@gmail.com</a> from your account’s email address, with the subject “Account deletion”. We delete the account within 7 days and confirm it to you.</p>
 <h2>What is deleted</h2>
 <p>Permanently: your account (email address, Google id), your trial and scan counters. Only the hash of the phone’s id stays, unlinked from you and your account, so that deleting an account does not give a new free trial.</p>
-<p>Your collection is not affected: it is stored only on your phone and disappears when you uninstall the app.</p>
+<p>Your collection is not affected: it is stored on your phone and disappears when you uninstall the app (except in your phone’s Google or iCloud backup, if it is on).</p>
 <p>Deleting your account does not cancel an active Premium subscription: cancel it in Google Play (Payments &amp; subscriptions) or in your iPhone’s settings.</p>'''
 
 for lang, name, title, desc, body in [
